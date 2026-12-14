@@ -2,6 +2,8 @@
 
 [![Deploy on Hostinger](https://assets.hostinger.com/vps/deploy.svg)](https://www.hostinger.com/web-apps-hosting)
 
+A starter for deploying a Next.js app on [Hostinger](https://www.hostinger.com/) with [Node.js web apps hosting](https://www.hostinger.com/web-apps-hosting).
+
 ## What this repository provides
 
 - A minimal Next.js starter app
@@ -11,7 +13,7 @@
 
 ## Requirements
 
-- A Hostinger plan with Node.js web apps hosting enabled
+- A [Hostinger plan with Node.js web apps hosting](https://www.hostinger.com/web-apps-hosting)
 - A GitHub repository containing your Next.js app
 - Node.js 20 LTS recommended
 
